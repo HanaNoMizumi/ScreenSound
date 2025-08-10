@@ -1,0 +1,14 @@
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+F:\EstudoProgramacao\CSharp\Aula 1\csharp-01-aula_1\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
